@@ -426,6 +426,21 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://shhop.netlify.app/product/91/mtn-5g-wi-fi-router-mini-ups-power-bank-charger</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://shhop.netlify.app/product/92/brand-new-3-in-1-breakfast-maker-toaster-oven-coffee-maker-frying-pan</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://shhop.netlify.app/product/93/touchscreen-laptop-pc-intel-celeron-n3350-4gb-ram-windows-11-pro</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://shhop.netlify.app/jobs/2/free-diver</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
@@ -477,6 +492,11 @@
   </url>
   <url>
     <loc>https://shhop.netlify.app/jobs/36/jobs-at-china-town-kansanga</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://shhop.netlify.app/jobs/37/microfinance-team-leaders</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
