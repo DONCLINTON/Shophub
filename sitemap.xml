@@ -446,6 +446,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://shhop.netlify.app/product/95/samsung-note-10</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://shhop.netlify.app/jobs/3/workshop-accounts-assistant-m-f-job-at-cfao-mobility</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
