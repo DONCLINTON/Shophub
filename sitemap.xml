@@ -537,4 +537,10 @@
     <priority>0.8</priority>
     <image:image><image:loc>https://lulijpkeslesdeyemada.supabase.co/storage/v1/object/public/rental-photos/1795774527929_0_1001924037.jpg</image:loc></image:image>
   </url>
+  <url>
+    <loc>https://shhop.netlify.app/rentals/5/apartment-muyenga-bukasa/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image><image:loc>https://lulijpkeslesdeyemada.supabase.co/storage/v1/object/public/rental-photos/1797057566328_0_1001949639.jpg</image:loc></image:image>
+  </url>
 </urlset>
