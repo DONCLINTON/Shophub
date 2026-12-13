@@ -516,6 +516,11 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://shhop.netlify.app/jobs/40/female-baker-cake-decorator</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://shhop.netlify.app/rentals/1/double-room-nsambya-kilombe/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
