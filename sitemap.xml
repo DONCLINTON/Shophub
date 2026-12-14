@@ -451,6 +451,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://shhop.netlify.app/product/96/portraits-a3</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://shhop.netlify.app/jobs/3/workshop-accounts-assistant-m-f-job-at-cfao-mobility</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
@@ -517,6 +522,11 @@
   </url>
   <url>
     <loc>https://shhop.netlify.app/jobs/40/female-baker-cake-decorator</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://shhop.netlify.app/jobs/41/tmt-supermarket-jobs-in-munyonyo-jobs-at-tmt-supermarket-munyonyo</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
