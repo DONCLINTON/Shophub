@@ -561,6 +561,26 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://shhop.netlify.app/jobs/43/care-givers</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://shhop.netlify.app/jobs/44/farm-workers-needed-in-canada-salary-2-453-to-4-571</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://shhop.netlify.app/jobs/45/house-keepers-needed-in-canada-salary-2-800</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://shhop.netlify.app/jobs/46/security-guards-needed-in-canada-salary-2700</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://shhop.netlify.app/rentals/1/double-room-nsambya-kilombe/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
